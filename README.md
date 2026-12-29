@@ -6,7 +6,6 @@ Play: https://rrmn.github.io/burg-20/
 
 ![The house on the table, Neo looks over the edge](picture.jpg)
 
-* Choose one of the four and tell him, her or Neo what to do.
-* ЮРА!!!! is the red button.
+* You can just watch. Or choose one of the four and tell him, her or Neo what to do.
 * "Игры" opens six short games.
 * On 31 December the whole family comes.
